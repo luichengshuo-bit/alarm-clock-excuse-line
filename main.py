@@ -1,8 +1,10 @@
+"""Write the funniest one-line alarm clock excuse entry to /output/entry.txt."""
+
 import os
 
-SENTENCE = "You threw me at the drywall on Tuesday; my hammer is bent, my spring is proud, and I simply refused to scream for a man who wears loafers."
+SENTENCE = "You hurled me at the drywall on Tuesday; my hammer is bent, my spring is proud, and I simply refused to scream for a man in loafers."
 
-def main():
+def main() -> None:
     target_dir = "/output"
     target_path = os.path.join(target_dir, "entry.txt")
     
